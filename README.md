@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full-Stack+Engineer+%7C+MERN+%7C+FastAPI+%7C+Spring+Boot;AI+Engineering+%7C+LangChain+%7C+LangGraph+%7C+RAG;DevOps+Enthusiast+%7C+AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+Cloud+Infrastructure+%7C+Automation;Workflow+Automation+%7C+n8n+%7C+AI+Agents;Designing+Scalable+%26+Reliable+Systems" alt="Typing SVG" />
-</a> 
+</a>  
 
 </div>
 
